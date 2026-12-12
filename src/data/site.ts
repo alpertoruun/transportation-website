@@ -22,7 +22,7 @@ export const siteConfig = {
     full: 'Fatih, Orhangazi Cd. No:9A, 06980 Pursaklar/Ankara',
   },
   social: {
-    instagram: 'https://instagram.com/leventoglunakliyat',
+    instagram: 'https://instagram.com/ankaraleventoglunakliyat',
     facebook: 'https://facebook.com/leventoglunakliyat',
   },
   gtmId: 'GTM-XXXXXXX', // Google Tag Manager - kullanıcı kendi ID'sini girecek
